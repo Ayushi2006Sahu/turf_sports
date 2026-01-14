@@ -1,6 +1,6 @@
 import { SignIn, SignedIn, SignedOut, UserButton } from "@clerk/clerk-react";
 import { CheckCircle2, ArrowRight, Trophy } from "lucide-react";
-
+import trophyImg from "../assets/logo.jpeg";
 export default function CustomerLogin() {
   const handleContinue = () => {
     window.location.href = "/sports";
@@ -167,9 +167,13 @@ export default function CustomerLogin() {
             {/* Header */}
             <div style={styles.header}>
               <div style={styles.iconBox}>
-                <Trophy size={28} color="#60a5fa" />
+                <img
+    src={trophyImg}
+    alt="Trophy"
+    style={{ width: 28, height: 28 }}
+  />
               </div>
-              <h1 style={styles.title}>TurfSports</h1>
+              <h1 style={styles.title}>TURFX</h1>
               <p style={styles.subtitle}>Book your sports court now</p>
             </div>
 

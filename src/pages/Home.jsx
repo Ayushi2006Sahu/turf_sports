@@ -1,5 +1,5 @@
 import { MapPin, Users, Zap, Trophy, Lock, TrendingUp, ArrowRight, ChevronDown } from "lucide-react";
-
+import trophyImg from "../assets/logo.jpeg";
 export default function Home() {
   const handleCustomerLogin = () => {
     window.location.href = "/customer-login";
@@ -216,8 +216,12 @@ export default function Home() {
       <nav style={styles.nav}>
         <div style={styles.navContent}>
           <div style={styles.logo}>
-            <Trophy size={32} color="#60a5fa" />
-            <span style={styles.logoText}>TurfSports</span>
+            <img
+    src={trophyImg}
+    alt="Trophy"
+    style={{ width: 28, height: 28 }}
+  />
+            <span style={styles.logoText}>TURFX</span>
           </div>
           <div style={styles.navLinks}>
             <a href="#features" style={styles.navLink}>Features</a>
@@ -276,7 +280,7 @@ export default function Home() {
       {/* Features Section */}
       <section id="features" style={{...styles.section, ...styles.featuresBg}}>
         <div style={styles.sectionContent}>
-          <h2 style={styles.sectionTitle}>Why Choose TurfSports?</h2>
+          <h2 style={styles.sectionTitle}>Why Choose TURFX?</h2>
           <p style={styles.sectionSubtitle}>Everything you need for perfect sports booking experience</p>
 
           <div style={styles.grid}>
@@ -366,7 +370,7 @@ export default function Home() {
 
       {/* Footer */}
       <footer style={styles.footer}>
-        <p style={{ marginBottom: '1rem' }}>© 2026 TurfSports. All rights reserved.</p>
+        <p style={{ marginBottom: '1rem' }}>© 2026 TURFX. All rights reserved.</p>
         <div style={{ display: 'flex', gap: '1.5rem', justifyContent: 'center', fontSize: '0.875rem' }}>
           <a href="#" style={{ color: '#94a3b8', textDecoration: 'none' }}>Privacy</a>
           <a href="#" style={{ color: '#94a3b8', textDecoration: 'none' }}>Terms</a>

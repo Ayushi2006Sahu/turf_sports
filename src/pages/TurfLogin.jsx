@@ -190,7 +190,7 @@ export default function TurfLogin() {
               <div style={styles.iconBox}>
                 <Building2 size={28} color="#3b82f6" />
               </div>
-              <h1 style={styles.title}>TurfSports</h1>
+              <h1 style={styles.title}>TURFX</h1>
               <p style={styles.subtitle}>Turf Owner Portal</p>
             </div>
 

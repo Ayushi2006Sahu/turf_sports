@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Zap, MapPin, Trophy, Users } from "lucide-react";
+import trophyImg from "../assets/logo.jpeg";
 
 export default function SelectSports() {
   const [selectedSport, setSelectedSport] = useState(null);
@@ -312,7 +313,11 @@ export default function SelectSports() {
         {/* Header */}
         <div style={styles.header}>
           <div style={styles.iconBox}>
-            <Trophy size={28} color="#a855f7" />
+             <img
+    src={trophyImg}
+    alt="Trophy"
+    style={{ width: 28, height: 28 }}
+  />
           </div>
           <h2 style={styles.title}>Select Your Sport</h2>
           <p style={styles.subtitle}>Choose a sport and find nearby courts</p>
