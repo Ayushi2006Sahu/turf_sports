@@ -12,22 +12,16 @@ import TurfDashboard from "./pages/TurfDashboard";
 
 export default function App() {
   return (
-    <BrowserRouter>
-      <Routes>
-        <Route path="/" element={<Home />} />
-
-        {/* Customer Flow */}
-        <Route path="/customer-login" element={<CustomerLogin />} />
-        <Route path="/sports" element={<SelectSports />} />
-        <Route path="/turfs" element={<NearbyTurfs />} />
-        <Route path="/availability" element={<Availability />} />
-        <Route path="/group-split" element={<GroupSplit />} />
-        <Route path="/payment" element={<Payment />} />
-
-        {/* Turf Owner Flow */}
-        <Route path="/turf-login" element={<TurfLogin />} />
-        <Route path="/turf-dashboard" element={<TurfDashboard />} />
-      </Routes>
-    </BrowserRouter>
+    <div style={{
+      height: "100vh",
+      display: "flex",
+      justifyContent: "center",
+      alignItems: "center",
+      flexDirection: "column",
+      fontFamily: "Arial"
+    }}>
+      <h1>🚧 Website Under Construction 🚧</h1>
+      <p>We are working on something awesome. Please check back soon.</p>
+    </div>
   );
 }
